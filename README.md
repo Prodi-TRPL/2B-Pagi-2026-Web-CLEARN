@@ -95,7 +95,7 @@
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/username/CLEARN.git
+git clone https://github.com/Prodi-TRPL/2B-Pagi-2026-Web-CLEARN.git
 
 # 2. Masuk ke folder project
 cd CLEARN
@@ -226,5 +226,3 @@ CLEARN/
 │   └── web.php                 # Definisi route aplikasi
 └── vite.config.js              # Konfigurasi Vite
 ```
-
-

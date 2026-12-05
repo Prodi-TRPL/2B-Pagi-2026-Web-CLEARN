@@ -25,10 +25,10 @@ class DummyCourseSeeder extends Seeder
         Storage::disk('public')->makeDirectory('course-thumbnails');
 
         // Ambil kategori untuk referensi
-        $categoryProgramming = Category::where('category_name', 'Pemrograman & IT')->first();
-        $categoryDesign      = Category::where('category_name', 'Desain Grafis & UI/UX')->first();
-        $categoryBusiness    = Category::where('category_name', 'Bisnis & Pemasaran')->first();
-        $categoryData        = Category::where('category_name', 'Sains Data & AI')->first();
+        $categoryProgramming = Category::where('category_name', 'Web Development')->first();
+        $categoryDesign      = Category::where('category_name', 'UI/UX Design')->first();
+        $categoryBusiness    = Category::where('category_name', 'Digital Marketing')->first();
+        $categoryData        = Category::where('category_name', 'Data Science & AI')->first();
 
         if (!$categoryProgramming || !$categoryDesign || !$categoryBusiness || !$categoryData) {
             $this->command->error('Data Kategori belum ada. Pastikan CategorySeeder sudah dijalankan.');
@@ -38,28 +38,28 @@ class DummyCourseSeeder extends Seeder
         // Data 12 Kursus Realistis menggunakan gambar Anda
         $coursesData = [
             // Mentor Arif (Data Science)
-            ['mentor_email' => 'arif@clearn.com', 'image' => 'py.png', 'title' => 'Mastering Python untuk Data Science', 'category_id' => $categoryData->id, 'price' => 250000],
-            ['mentor_email' => 'arif@clearn.com', 'image' => 'machine learning.jpg', 'title' => 'Machine Learning untuk Pemula', 'category_id' => $categoryData->id, 'price' => 175000],
+            ['mentor_email' => 'arif@gmail.com', 'image' => 'py.png', 'title' => 'Mastering Python untuk Data Science', 'category_id' => $categoryData->id, 'price' => 250000],
+            ['mentor_email' => 'arif@gmail.com', 'image' => 'machine learning.jpg', 'title' => 'Machine Learning untuk Pemula', 'category_id' => $categoryData->id, 'price' => 175000],
             
             // Mentor Alya (Design)
-            ['mentor_email' => 'alya@clearn.com', 'image' => 'figma.png', 'title' => 'UI/UX Design dengan Figma', 'category_id' => $categoryDesign->id, 'price' => 150000],
-            ['mentor_email' => 'alya@clearn.com', 'image' => 'canva.jpg', 'title' => 'Desain Sosial Media dengan Canva', 'category_id' => $categoryDesign->id, 'price' => 200000],
+            ['mentor_email' => 'alya@gmail.com', 'image' => 'figma.png', 'title' => 'UI/UX Design dengan Figma', 'category_id' => $categoryDesign->id, 'price' => 150000],
+            ['mentor_email' => 'alya@gmail.com', 'image' => 'canva.jpg', 'title' => 'Desain Sosial Media dengan Canva', 'category_id' => $categoryDesign->id, 'price' => 200000],
             
             // Mentor Rivo (Web Dev)
-            ['mentor_email' => 'rivo@clearn.com', 'image' => 'course-laravel.png', 'title' => 'Full-Stack Web Developer dengan Laravel', 'category_id' => $categoryProgramming->id, 'price' => 300000],
-            ['mentor_email' => 'rivo@clearn.com', 'image' => 'node js.png', 'title' => 'Membangun REST API dengan Node.js', 'category_id' => $categoryProgramming->id, 'price' => 220000],
+            ['mentor_email' => 'rivo@gmail.com', 'image' => 'course-laravel.png', 'title' => 'Full-Stack Web Developer dengan Laravel', 'category_id' => $categoryProgramming->id, 'price' => 300000],
+            ['mentor_email' => 'rivo@gmail.com', 'image' => 'node js.png', 'title' => 'Membangun REST API dengan Node.js', 'category_id' => $categoryProgramming->id, 'price' => 220000],
             
             // Mentor Aysel (Marketing)
-            ['mentor_email' => 'aysel@clearn.com', 'image' => 'digital marketing.jpg', 'title' => 'Strategi Digital Marketing 2026', 'category_id' => $categoryBusiness->id, 'price' => 100000],
-            ['mentor_email' => 'aysel@clearn.com', 'image' => 'seo.jpg', 'title' => 'SEO Mastery untuk Website Baru', 'category_id' => $categoryBusiness->id, 'price' => 125000],
+            ['mentor_email' => 'aysel@gmail.com', 'image' => 'digital marketing.jpg', 'title' => 'Strategi Digital Marketing 2026', 'category_id' => $categoryBusiness->id, 'price' => 100000],
+            ['mentor_email' => 'aysel@gmail.com', 'image' => 'seo.jpg', 'title' => 'SEO Mastery untuk Website Baru', 'category_id' => $categoryBusiness->id, 'price' => 125000],
             
             // Mentor Fai (Mobile Dev)
-            ['mentor_email' => 'fai@clearn.com', 'image' => 'flutter.jpg', 'title' => 'Flutter Masterclass: Buat Aplikasi Android & iOS', 'category_id' => $categoryProgramming->id, 'price' => 350000],
-            ['mentor_email' => 'fai@clearn.com', 'image' => 'kotlin.png', 'title' => 'Pemrograman Kotlin dari Nol', 'category_id' => $categoryProgramming->id, 'price' => 150000],
+            ['mentor_email' => 'fai@gmail.com', 'image' => 'flutter.jpg', 'title' => 'Flutter Masterclass: Buat Aplikasi Android & iOS', 'category_id' => $categoryProgramming->id, 'price' => 350000],
+            ['mentor_email' => 'fai@gmail.com', 'image' => 'kotlin.png', 'title' => 'Pemrograman Kotlin dari Nol', 'category_id' => $categoryProgramming->id, 'price' => 150000],
             
             // Mentor Asa (Business)
-            ['mentor_email' => 'asa@clearn.com', 'image' => 'bussines analyst.jpg', 'title' => 'Business Analytics & Strategy', 'category_id' => $categoryBusiness->id, 'price' => 250000],
-            ['mentor_email' => 'asa@clearn.com', 'image' => 'finance.jpg', 'title' => 'Manajemen Keuangan untuk Startup', 'category_id' => $categoryBusiness->id, 'price' => 180000],
+            ['mentor_email' => 'asa@gmail.com', 'image' => 'bussines analyst.jpg', 'title' => 'Business Analytics & Strategy', 'category_id' => $categoryBusiness->id, 'price' => 250000],
+            ['mentor_email' => 'asa@gmail.com', 'image' => 'finance.jpg', 'title' => 'Manajemen Keuangan untuk Startup', 'category_id' => $categoryBusiness->id, 'price' => 180000],
         ];
 
         $manager = new ImageManager(new Driver());
